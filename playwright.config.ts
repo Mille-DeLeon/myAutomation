@@ -4,7 +4,7 @@ import { defineBddConfig } from 'playwright-bdd';
 /* Turn .feature files into Playwright tests (generated into .features-gen/). */
 const testDir = defineBddConfig({
   features: 'features/**/*.feature',
-  steps: 'features/steps/**/*.ts',
+  steps: 'steps/**/*.ts',
 });
 
 export default defineConfig({
